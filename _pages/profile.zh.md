@@ -34,7 +34,7 @@ redirect_from: /zh/experience/
     <div class="profile-entry">
       <h3>Vanderbilt University</h3>
       <p class="profile-meta">生物医学工程博士后研究员 · 2024<br>神经科学研究生 · 2021–2024</p>
-      <p>在神经科学与生物医学工程的交叉领域，运用神经记录、神经影像、计算分析和实验设计，研究认知发展。</p>
+      <p>在神经科学与生物医学工程的交叉学科中，运用神经记录、神经影像、计算分析和实验设计，研究认知发展。</p>
     </div>
 
     <div class="profile-entry">

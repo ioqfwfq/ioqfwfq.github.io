@@ -10,7 +10,7 @@ author_profile: true
   <h1>研究</h1>
 
   <p class="research-intro">
-    我的研究处于神经科学、工程与临床医学的交叉领域。我结合行为、神经影像、电生理记录与计算建模，探索认知功能，并衔接基础科学与人类研究。
+    我的研究属于神经科学、工程与临床医学的交叉学科。我结合行为、神经影像、电生理记录与计算建模，探索认知功能，并衔接基础科学与人类研究。
   </p>
 
   <p class="research-more research-publications-link"><a href="/zh/publications/">查看完整论文列表 →</a></p>
