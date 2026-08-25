@@ -18,7 +18,7 @@ redirect_from:
 
       <div class="hero-cta">
         <a href="/assets/Junda_Zhu_CV_cn.html" target="_blank" class="btn-primary" rel="noopener">
-          <i class="fas fa-download"></i> 下载简历
+          <i class="fas fa-download"></i> 下载履历
         </a>
         <a href="/zh/contact/" class="btn-secondary">
           <i class="fas fa-envelope"></i> 联系我
