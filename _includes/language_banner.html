@@ -1,9 +1,9 @@
 <!-- Cookieless language picker: auto-detects the browser's preferred language
-     and asks once per tab session. The detected language is preselected in the
-     dropdown, so confirming is a single click. Dismissal via ✕, a click
-     outside the banner, or scrolling all count as "not now" for the session.
-     Choice lives in sessionStorage only (tab-scoped, wiped on close) and
-     in-site clicks never re-trigger it. -->
+     and preselects it in the dropdown. Shows once per tab session for every
+     visitor, even when languages match (fresh tab, external entry, or reload).
+     Dismissal via ✕, a click outside the banner, or scrolling keeps it quiet
+     for the rest of the tab session; in-site clicks never re-trigger it.
+     Choice lives in sessionStorage only (tab-scoped, wiped on close). -->
 <div id="lang-banner" class="lang-banner" hidden>
   <span class="lang-banner__label">🌐 选择语言 · Language</span>
   <select id="lang-select" aria-label="Language / 语言">
@@ -26,7 +26,6 @@
     var detected = /^zh/i.test(langs[0] || '') ? 'zh' : 'en';
     try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
     if (document.referrer.indexOf(location.origin) === 0) return; // in-site click: respect it
-    if (detected === pageLang) return;                            // already where they want to be
     var select = document.getElementById('lang-select');
     select.value = detected;                                      // prefill the auto-detection
     var remember = function (v) { try { sessionStorage.setItem(KEY, v); } catch (e) {} };
