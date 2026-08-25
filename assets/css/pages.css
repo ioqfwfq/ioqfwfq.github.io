@@ -49,6 +49,19 @@ a:hover { color: var(--warm); }
 .language-toggle a { padding: 0; color: var(--muted); background: transparent; border: 0; text-decoration: none; }
 .language-toggle a:hover { color: var(--warm); background: transparent; }
 
+/* Cookieless language picker: slim ask-once bar, detected language preselected. */
+.lang-banner { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .6em; padding: .5em 2.5em; background: var(--paper-deep); border-bottom: 1px solid var(--rule); font: var(--text-xs) var(--font-sans); color: var(--muted); animation: lang-banner-in .25s ease; }
+.lang-banner[hidden] { display: none; }
+.lang-banner__label { letter-spacing: .04em; }
+.lang-banner select { font: var(--text-xs) var(--font-sans); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: .15em .4em; cursor: pointer; }
+.lang-banner select:focus { outline: 1px solid var(--accent); }
+.lang-banner__ok { font: var(--text-xs) var(--font-sans); color: var(--accent); background: transparent; border: 0; border-bottom: 1px solid var(--accent); border-radius: 0; padding: 0; letter-spacing: .05em; cursor: pointer; }
+.lang-banner__ok:hover { color: var(--warm); border-color: var(--warm); }
+.lang-banner__close { margin-left: .8em; color: var(--muted); background: transparent; border: 0; padding: 0; cursor: pointer; font-size: var(--text-xs); }
+.lang-banner__close:hover { color: var(--ink); }
+@keyframes lang-banner-in { from { opacity: 0; transform: translateY(-100%); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .lang-banner { animation: none; } }
+
 #main { max-width: 1120px; margin: 2.4em auto 5em; padding: 0 2em; }
 .sidebar { margin-bottom: 3em; }
 .home-sidebar .author__avatar { width: 82px; }

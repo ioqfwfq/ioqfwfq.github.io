@@ -1,0 +1,62 @@
+<!-- Cookieless language picker: auto-detects the browser's preferred language
+     and asks once per tab session. The detected language is preselected in the
+     dropdown, so confirming is a single click. Dismissal via ✕, a click
+     outside the banner, or scrolling all count as "not now" for the session.
+     Choice lives in sessionStorage only (tab-scoped, wiped on close) and
+     in-site clicks never re-trigger it. -->
+<div id="lang-banner" class="lang-banner" hidden>
+  <span class="lang-banner__label">🌐 选择语言 · Language</span>
+  <select id="lang-select" aria-label="Language / 语言">
+    <option value="en">English</option>
+    <option value="zh">中文</option>
+  </select>
+  <button type="button" id="lang-ok" class="lang-banner__ok">确定 · OK</button>
+  <button type="button" id="lang-close" class="lang-banner__close" aria-label="Close 关闭">✕</button>
+</div>
+<script>
+  (function () {
+    'use strict';
+    var KEY = 'langPref';
+    var banner = document.getElementById('lang-banner');
+    if (!banner) return;
+    var path = location.pathname;
+    if (/^\/404/.test(path)) return;
+    var pageLang = /^\/zh(\/|$)/.test(path) ? 'zh' : 'en';
+    var langs = navigator.languages || [navigator.language || navigator.userLanguage || ''];
+    var detected = /^zh/i.test(langs[0] || '') ? 'zh' : 'en';
+    try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
+    if (document.referrer.indexOf(location.origin) === 0) return; // in-site click: respect it
+    if (detected === pageLang) return;                            // already where they want to be
+    var select = document.getElementById('lang-select');
+    select.value = detected;                                      // prefill the auto-detection
+    var remember = function (v) { try { sessionStorage.setItem(KEY, v); } catch (e) {} };
+    var onOutside, onScroll;
+    var cleanup = function () {
+      document.removeEventListener('click', onOutside, true);
+      window.removeEventListener('scroll', onScroll, true);
+    };
+    var dismiss = function () {
+      cleanup();
+      remember('dismissed');
+      banner.hidden = true;
+    };
+    onOutside = function (e) { if (!banner.contains(e.target)) dismiss(); };
+    onScroll = function () {
+      if ((window.scrollY || document.documentElement.scrollTop || 0) > 20) dismiss();
+    };
+    document.getElementById('lang-close').addEventListener('click', dismiss);
+    document.getElementById('lang-ok').addEventListener('click', function () {
+      var choice = select.value;
+      cleanup();
+      remember(choice);
+      if (choice === pageLang) { banner.hidden = true; return; }
+      var target;
+      if (choice === 'zh') target = path === '/' ? '/zh/' : '/zh' + path.replace(/\/?$/, '/');
+      else target = path.replace(/^\/zh\/?/, '/');
+      location.href = target + location.search + location.hash;
+    });
+    document.addEventListener('click', onOutside, true);
+    window.addEventListener('scroll', onScroll, { capture: true, passive: true });
+    banner.hidden = false;
+  })();
+</script>
