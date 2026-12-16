@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Junda Zhu, Ph.D."
-description              : "Neuroscientist | Biomedical Engineer"
+description              : "Neuroscientist | Engineer"
 repository               : "ioqfwfq/ioqfwfq.github.io"
 
 # Cloudflare Web Analytics (cookieless) — paste the beacon token from
@@ -22,12 +22,12 @@ author:
   name             : "Junda Zhu, Ph.D."
   avatar           : "/images/profile-photo-small.jpg"
   bio              : "Postdoctoral Scientist | Cedars-Sinai Medical Center"
-  location         : "Los Angeles, CA"
+  location         : "Los Angeles, CA, US"
   employer         : "Cedars-Sinai Medical Center"
   pubmed           :  # Optional: Link to PubMed search or author profile
   googlescholar    : "https://scholar.google.com/citations?user=baTkGRAAAAAJ"
   orcid            :  # TODO: add https://orcid.org/0000-xxxx-xxxx-xxxx
-  email            : "junda.zhu@csmc.edu"
+  email            : "jzhu.neuro@gmail.com"
   github           : "ioqfwfq"
   linkedin         : "jundazhu"
 

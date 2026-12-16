@@ -10,7 +10,7 @@ author_profile: true
   <h1>联系方式</h1>
 
   <p class="contact-lede">
-    工作邮箱：<strong>junda.zhu@csmc.edu</strong>
+    邮箱：<a href="mailto:jzhu.neuro@gmail.com"><strong>jzhu.neuro@gmail.com</strong></a>
   </p>
 
   <div class="contact-links">

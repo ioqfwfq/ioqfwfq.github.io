@@ -10,7 +10,7 @@ author_profile: true
   <h1>Contact</h1>
 
   <p class="contact-lede">
-    Email: <strong>junda.zhu@csmc.edu</strong>
+    Email: <a href="mailto:jzhu.neuro@gmail.com"><strong>jzhu.neuro@gmail.com</strong></a>
   </p>
 
   <div class="contact-links">

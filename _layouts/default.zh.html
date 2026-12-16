@@ -1,37 +1,36 @@
 ---
-layout: compress
 ---
-
 <!doctype html>
-<html lang="zh" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include language_banner.html %}
-
-    {% include language_toggle.html %}    
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
-      </article>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | 朱君达博士</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | escape }}">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=plain-20261214">
+</head>
+<body>
+  <header class="site-header">
+    <div class="title-block">
+      <a class="site-title" href="/zh/">朱君达博士</a>
+      <p class="site-subtitle">神经科学家与工程师 · Los Angeles, CA, US</p>
     </div>
+    <nav class="site-nav" aria-label="主导航">
+      {% for link in site.data.navigation.main-zh %}
+        <a href="{{ link.url }}"{% if page.url == link.url %} class="active"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+      <a class="language-link" href="{{ page.url | replace_first: '/zh', '' }}">English</a>
+    </nav>
+  </header>
 
-    {% include scripts.html %}
+  <main id="main" class="content">
+    {{ content }}
+  </main>
 
-  </body>
+  <footer class="site-footer">
+    <span>© 朱君达 · Los Angeles, CA, US</span>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </footer>
+</body>
 </html>

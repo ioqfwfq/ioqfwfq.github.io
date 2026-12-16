@@ -1,173 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>履历 - 朱君达博士</title>
   <style>
-    body { font-family: "SimSun", "宋体", serif; margin: 40px; color: #000; background: #fff; }
-    h1, h2 { margin-bottom: 0; }
-    h1 { font-size: 28px; text-align: center; margin-top: 0; }
-    h2 { font-size: 20px; border-bottom: 1px solid #000; padding-bottom: 5px; margin-top: 30px; }
-    p, li { font-size: 16px; line-height: 1.5; }
-    ul { list-style-type: disc; padding-left: 20px; }
-    .contact-info { text-align: center; font-size: 16px; margin-bottom: 30px; }
-    .section { margin-bottom: 20px; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      color: #000;
+      background: #fff;
+      margin: 0;
+      line-height: 1.5;
+      font-size: 11.5pt;
+    }
+    .page {
+      max-width: 8.5in;
+      margin: 0.6in auto;
+      padding: 0 0.7in 0.7in;
+      background: #fff;
+    }
+    .masthead {
+      text-align: center;
+      border-bottom: 1.5px solid #000;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+    .masthead h1 {
+      font-size: 22pt;
+      margin: 0;
+      font-weight: 700;
+    }
+    .masthead .lead {
+      margin-top: 4px;
+      font-size: 12.5pt;
+    }
+    .masthead .contact {
+      font-size: 10pt;
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+    .masthead .contact a {
+      color: #000;
+      text-decoration: none;
+    }
+    .masthead .sep { margin: 0 5px; }
+    .section { margin-top: 16px; }
+    .section h2 {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 14px 0 8px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 2px;
+    }
+    .section h3 {
+      font-size: 11pt;
+      margin: 10px 0 5px;
+    }
+    p { margin: 8px 0; }
+    .tagline { margin: 8px 0; text-align: left; }
+    .keywords { margin: 8px 0; font-size: 10.5pt; }
+    ul {
+      margin: 6px 0;
+      padding-left: 20px;
+    }
+    ul li { margin: 4px 0; }
+    ul ul { margin: 3px 0; }
+    ul ul li { margin: 2px 0; }
+    .entry { margin: 8px 0; }
+    .entry .dates { font-style: normal; }
+    strong { font-weight: 700; }
+    em { font-style: italic; }
+    @media print {
+      @page { size: letter; margin: 0.6in; }
+      body { font-size: 10.5pt; }
+      .page { max-width: 100%; margin: 0; padding: 0; }
+      .section { page-break-inside: avoid; }
+      a { color: #000; text-decoration: none; }
+    }
   </style>
 </head>
 <body>
+  <main class="page">
+    <header class="masthead">
+      <h1>朱君达</h1>
+      <div class="lead">博士</div>
+      <div class="contact">
+        Los Angeles, CA, US <span class="sep">&middot;</span>
+        <a href="mailto:jzhu.neuro@gmail.com">jzhu.neuro@gmail.com</a>
+        <span class="sep">&middot;</span><a href="https://zhujunda.com">Portfolio</a>
+      </div>
+    </header>
 
-<h1>朱君达 博士 (Junda Zhu, Ph.D.)</h1>
-<div class="contact-info">
-  Los Angeles, CA ·
-  <a href="https://zhujunda.com" target="_blank">Portfolio</a> ·
-  <a href="https://github.com/ioqfwfq" target="_blank">GitHub</a> ·
-  <a href="https://scholar.google.com/citations?user=baTkGRAAAAAJ" target="_blank">Google Scholar</a> ·
-  <a href="https://www.linkedin.com/in/jundazhu/" target="_blank">LinkedIn</a> ·
-  <a href="mailto:junda.zhu@csmc.edu">junda.zhu@csmc.edu</a>
-</div>
+    <section class="section">
+      <h2>简介</h2>
+      <p class="tagline">神经科学家与工程师，通过脑机接口（BCI）、电生理、行为研究和神经影像研究认知功能及神经系统疾病，包括神经退行性疾病。具备多模态研究的设计、数据采集与分析经验，并熟悉神经调控工作流程。</p>
+      <p class="keywords"><strong>专业领域：</strong>神经影像 &middot; 人类与动物电生理 &middot; 行为任务 &middot; 神经数据分析 &middot; 神经调控 &middot; 学术交流</p>
+    </section>
 
-<div class="section">
-  <h2>专业概述</h2>
-  <p>神经科学家与工程师，研究涉及人类与非人灵长类的电生理、行为与神经影像。熟悉急性与慢性植入、侵入式与非侵入式记录，以及神经调控。能够独立完成完整的研究流程——从研究设计、数据采集（病房、手术室和线上）、质量控制，到解码分析与结果汇报。目前的工作聚焦于认知与决策任务中的闭环与离线信号处理。</p>
-</div>
+    <section class="section">
+      <h2>主要工作</h2>
+      <ul>
+        <li><strong>行为任务</strong>：Python/JavaScript 设计、部署与分析；线上线下参与者 100 余名</li>
+        <li><strong>临床采集</strong>：病房患者 10 余名；术中研究 10 余例；标准化采集与无菌流程</li>
+        <li><strong>器械评估</strong>：laminar 电极 Beta 测试；信号质量与植入路径评估</li>
+        <li><strong>临床合规</strong>：IRB、GCP/HSR、SOP；项目启动与培训文档</li>
+        <li><strong>分析与培训</strong>：规范代码与文档；发布开源工具；指导学生</li>
+        <li><strong>学术交流与基金支持</strong>：面向临床、工程、科研及产业团队的图表与简报；NIH R01 申请</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>核心贡献</h2>
-  <ul>
-    <li><strong>独立负责研究全流程</strong>：独立完成认知、记忆与决策任务的设计、开发（Python / JS）、上线运行、招募、预算与分析；在线上线下研究中，共采集 100 多名参与者（患者与健康对照）的数据。</li>
-    <li><strong>病房与手术室记录稳定运行</strong>：目前的项目已纳入约 10 名病房患者（含两例儿童）与约 5 例术中实验；通过标准化设置与检查清单保障信号质量与无菌流程。</li>
-    <li><strong>产业合作（公司名称保密）</strong>：在 NHP 模型（Vanderbilt）与人类术中研究（Cedars-Sinai）中对新一代 laminar 电极进行 Beta 测试；就信号质量、植入路径与无菌操作流程提供反馈。</li>
-    <li><strong>临床与法规事务</strong>：协调 IRB 提交与修订；遵循 GCP/HSR 与现场 SOP；参与项目启动与培训材料编写。</li>
-    <li><strong>可复现的分析流程</strong>：统一代码库与运行手册；开源工具包以减少重复工作、加快迭代。</li>
-    <li><strong>培训与指导</strong>：在 Vanderbilt 与 Cedars-Sinai 培训本科生与研究生；编写入门文档与 SOP。</li>
-    <li><strong>学术沟通与基金贡献</strong>：为跨学科合作团队制作图表与简报；提供的初步数据支持了 NIH R01 项目的成功申请。</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>技能与工具</h2>
+      <ul>
+        <li><strong>研究技术</strong>：行为任务、各类神经数据采集系统、神经影像（fMRI、DTI、CT）、神经调控</li>
+        <li><strong>编程与分析</strong>：Python、MATLAB、R；机器学习、统计建模</li>
+        <li><strong>软件平台</strong>：PsychoPy/Pavlovia、Psychtoolbox、AFNI、FreeSurfer</li>
+        <li><strong>临床研究</strong>：IRB、GCP/HSR、ISO 14155</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>技能与工具</h2>
-  <ul>
-    <li><strong>临床事务</strong>：IRB / ISO 14155、GCP/HSR、项目启动与现场培训、AE 报告</li>
-    <li><strong>神经数据与机器学习</strong>：Python、MATLAB、R（10+ 年）；pandas、scikit-learn、PyTorch；SVM / LDA / RNN；dPCA / GAM / Mixed-effects</li>
-    <li><strong>数据采集硬件</strong>：Blackrock NeuroPort/CerePlex；Neuralynx；NI DAQ；Open Ephys；Neuropixels；Brainsight Vet（神经导航与机器人引导）；放大器；眼动追踪</li>
-    <li><strong>实验设计</strong>：Psychtoolbox、PsychoPy/Pavlovia、Cedrus 反应箱、Arduino、眼动追踪</li>
-    <li><strong>神经影像</strong>：fMRI / DTI；AFNI、FreeSurfer；纵向分析</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>工作经历</h2>
+      <div class="entry">
+        <div class="head"><strong>博士后研究员，神经外科</strong> &mdash; Cedars-Sinai Medical Center &mdash; <span class="dates">2024&ndash;至今</span></div>
+        <ul>
+          <li><strong>认知任务</strong>：病房、术中及线上研究</li>
+          <li><strong>分析流程</strong>：Python 与 MATLAB 标准化分析</li>
+          <li><strong>研究运营</strong>：IRB 文档、SOP 及术前演练</li>
+          <li><strong>器械评估</strong>：人类术中研究中的 laminar 电极</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="head"><strong>博士研究生，神经科学</strong> &mdash; Vanderbilt University &mdash; <span class="dates">2021&ndash;2024</span></div>
+        <ul>
+          <li><strong>研究方向</strong>：青少年工作记忆发展，结合电生理、纵向影像、行为与计算建模</li>
+          <li><strong>代表论文</strong>：Nature Neuroscience、iScience、Journal of Neurophysiology</li>
+          <li><strong>学生指导</strong>：数据分析与实验设计</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="head"><strong>博士研究生，神经科学</strong> &mdash; Wake Forest University School of Medicine &mdash; <span class="dates">2018&ndash;2021</span></div>
+        <ul>
+          <li><strong>研究方向</strong>：非人灵长类工作记忆发展；行为测试与前额叶电生理</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="head"><strong>研究助理，神经生物学</strong> &mdash; 南方科技大学 &mdash; <span class="dates">2015&ndash;2018</span></div>
+        <ul>
+          <li><strong>研究方向</strong>：神经系统发育与轴突导向的分子机制</li>
+          <li><strong>研究成果</strong>：PLOS Biology、Nucleic Acids Research 论文</li>
+        </ul>
+      </div>
+    </section>
 
-<div class="section">
-  <h2>工作经历</h2>
-  <ul>
-    <li><strong>博士后研究员，神经外科</strong> — Cedars-Sinai Medical Center，Los Angeles, CA — 2024–至今</li>
-    <li><strong>博士后研究员，生物医学工程</strong> — Vanderbilt University — 2024</li>
-    <li><strong>博士研究生，神经科学</strong> — Vanderbilt University — 2021–2024</li>
-    <li><strong>博士研究生，神经科学</strong> — Wake Forest University School of Medicine — 2018–2021</li>
-    <li><strong>研究助理，神经生物学</strong> — 南方科技大学 — 2015–2018</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>教育背景</h2>
+      <ul>
+        <li><strong>神经科学博士</strong> &mdash; Vanderbilt University，2024</li>
+        <li><strong>生物信息学学士</strong> &mdash; 南方科技大学，2018</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>教育背景</h2>
-  <ul>
-    <li><strong>神经科学博士</strong> — Vanderbilt University，2024</li>
-    <li><strong>生物信息学学士</strong> — 南方科技大学，2018</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>职业资质</h2>
+      <ul>
+        <li><strong>CITI Program</strong>：GCP；HSR；Conflicts of Interest</li>
+        <li><strong>HIPAA</strong>：Privacy &amp; Security Training</li>
+        <li><strong>Google 项目管理课程</strong></li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>资质认证</h2>
-  <ul>
-    <li><strong>CITI — Good Clinical Practice (GCP)</strong>，2024年6月–2027年6月</li>
-    <li><strong>CITI — Biomedical Investigators & Key Personnel (HSR)</strong>，2024年6月–2034年6月</li>
-    <li><strong>CITI — Conflicts of Interest (COI)</strong>，2024年6月–2028年6月</li>
-    <li><strong>HIPAA</strong> — Privacy & Security Training（当前有效）</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>学术服务</h2>
+      <ul>
+        <li><strong>编辑</strong>：<em>The Innovation Life</em>，2024&ndash;至今</li>
+        <li><strong>审稿</strong>：<em>Imaging Neuroscience</em>；<em>Experimental Brain Research</em>；<em>Frontiers in Computational Neuroscience</em>；<em>Journal of Neurophysiology</em></li>
+        <li><strong>会员</strong>：Society for Neuroscience，2021&ndash;至今</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>同行评议出版物</h2>
-  <ul>
-    <li>Mozumder, R., Wang, Z., Dang, W., <strong>Zhu, J.</strong>, Hammond, B.M., Machado, A., et al. (2026). Asynchronous firing and off states in working memory maintenance. <em>Cell Reports</em> 45(1).</li>
-    <li><strong>Zhu, J.</strong>, Garin, C.M., Qi, X.-L., Machado, A., Wang, Z., Hamed, S.B., Stanford, T.R., Salinas, E., Constantinidis, C. (2025). Longitudinal measures of monkey brain structure and activity through adolescence predict cognitive maturation. <em>Nature Neuroscience</em>.</li>
-    <li>Machado, A., <strong>Zhu, J.</strong>, et al. (2024). White Matter Microstructure and Working Memory of Macaques in Adolescence. <em>Journal of Vision</em>.</li>
-    <li><strong>Zhu, J.</strong>, Zhou, X.M., Constantinidis, C., Salinas, E., Stanford, T.R. (2024). Parallel signatures of cognitive maturation in primate antisaccade performance and prefrontal activity. <em>iScience</em>.</li>
-    <li><strong>Zhu, J.</strong>, Constantinidis, C. (2024). Neural Circuits and Processes of Working Memory. <em>Encyclopedia of the Human Brain</em>, 2nd ed.</li>
-    <li><strong>Zhu, J.</strong>, Hammond, B.M., Zhou, X.M., Constantinidis, C. (2023). Laminar pattern of adolescent development changes in working memory neuronal activity. <em>Journal of Neurophysiology</em> 130(4):980–989.</li>
-    <li>Han, P., She, Y., Yang, Z., Zhuang, M., Wang, Q., Luo, X., Yin, C., <strong>Zhu, J.</strong>, et al. (2022). Cbln1 regulates axon growth and guidance in multiple neural regions. <em>PLOS Biology</em>.</li>
-    <li><strong>Zhu, J.</strong>, Lodish, A.W., Silenzi, L., et al. (2021). Working Memory and Prefrontal Neural Activity of Macaques in Early Adolescence. <em>Journal of Vision</em>.</li>
-    <li>Liu, Y.H., <strong>Zhu, J.</strong>, Constantinidis, C., Zhou, X. (2021). Emergence of prefrontal neuron maturation properties by training recurrent neural networks in cognitive tasks. <em>iScience</em>.</li>
-    <li>Zhuang, M., Li, X., <strong>Zhu, J.</strong>, et al. (2019). The m6A reader YTHDF1 regulates axon guidance through translational control of Robo3.1 expression. <em>Nucleic Acids Research</em> 47(9):4765–4777.</li>
-    <li>Yu, J., Chen, M., Huang, H., <strong>Zhu, J.</strong>, et al. (2018). Dynamic m6A modification regulates local translation of mRNA in axons. <em>Nucleic Acids Research</em> 46(3):1412–1423.</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>代表性论文</h2>
+      <h3>期刊论文</h3>
+      <ul>
+        <li>Mozumder, R., Wang, Z., Dang, W., <strong>Zhu, J.</strong>, Hammond, B.M., Machado, A., et al. <em>Asynchronous firing and off states in working memory maintenance.</em> Cell Reports, 45(1), 2026.</li>
+        <li><strong>Zhu, J.</strong>, Garin, C.M., Qi, X.&#8209;L., Machado, A., Wang, Z., Hamed, S.B., Stanford, T.R., Salinas, E., Constantinidis, C. <em>Longitudinal measures of monkey brain structure and activity through adolescence predict cognitive maturation.</em> Nature Neuroscience, 28(11), 2344&ndash;2355, 2025.</li>
+        <li><strong>Zhu, J.</strong>, Zhou, X.M., Constantinidis, C., Salinas, E., Stanford, T.R. <em>Parallel signatures of cognitive maturation in primate antisaccade performance and prefrontal activity.</em> iScience, 27(8), 2024.</li>
+        <li><strong>Zhu, J.</strong>, Hammond, B.M., Zhou, X.M., Constantinidis, C. <em>Laminar pattern of adolescent development changes in working memory neuronal activity.</em> Journal of Neurophysiology, 130(4), 980&ndash;989, 2023.</li>
+        <li>Han, P., She, Y., Yang, Z., Zhuang, M., Wang, Q., Luo, X., Yin, C., <strong>Zhu, J.</strong>, et al. <em>Cbln1 regulates axon growth and guidance in multiple neural regions.</em> PLOS Biology, 20(11), e3001853, 2022.</li>
+        <li>Liu, Y.H., <strong>Zhu, J.</strong>, Constantinidis, C., Zhou, X. <em>Emergence of prefrontal neuron maturation properties by training recurrent neural networks in cognitive tasks.</em> iScience, 24(10), 2021.</li>
+        <li>Zhuang, M., Li, X., <strong>Zhu, J.</strong>, Zhang, J., Niu, F., Liang, F., Chen, M., Li, D., Han, P., Ji, S.J. <em>The m6A reader YTHDF1 regulates axon guidance through translational control of Robo3.1 expression.</em> Nucleic Acids Research, 47(9), 4765&ndash;4777, 2019.</li>
+        <li>Yu, J., Chen, M., Huang, H., <strong>Zhu, J.</strong>, Song, H., Park, J., Ji, S.J. <em>Dynamic m6A modification regulates local translation of mRNA in axons.</em> Nucleic Acids Research, 46(3), 1412&ndash;1423, 2018.</li>
+      </ul>
 
-<div class="section">
-  <h2>预印本</h2>
-  <ul>
-    <li><strong>Zhu, J.</strong>, Smith, C.R., Garin, C.M., Zhou, X.M., Calabro, F., Luna, B., et al. (2026). Trajectories of Response Inhibition Development in Adolescence. <em>bioRxiv</em>.</li>
-    <li>Jaffe, R., Dang, W., Gao, T., <strong>Zhu, J.</strong>, Constantinidis, C. (2026). Prefrontal Mechanisms of Rule Learning. <em>bioRxiv</em>.</li>
-    <li>McKeon, S.D., Petrie, D., Sydnor, V.J., Wang, Z., <strong>Zhu, J.</strong>, et al. (2025). Cross-species evidence for the refinement of intrinsic neural timescales supporting executive system maturation through adolescence. <em>bioRxiv</em>.</li>
-    <li>Alldritt, S., Ramirez, J.S.B., de Wael, R.V., Bethlehem, R., Seidlitz, J., Wang, Z., <strong>Zhu, J.</strong>, et al. (2024). Brain Charts for the Rhesus Macaque Lifespan. <em>bioRxiv</em>.</li>
-    <li>Wang, W., van Dammen, L., Moody, S.N., Kiesner, J., Neiderhiser, J.M., Dismukes, A., <strong>Zhu, J.</strong>, Constantinidis, C., Shirtcliff, E.A. (2020). The validation of estradiol extraction and analysis from hair. <em>OSF Preprints</em>.</li>
-  </ul>
-</div>
+      <h3>书籍章节</h3>
+      <ul>
+        <li><strong>Zhu, J.</strong>, Constantinidis, C. <em>Neural circuits and processes of working memory.</em> Encyclopedia of the Human Brain, 2nd ed., 2024.</li>
+      </ul>
 
-<div class="section">
-  <h2>学术服务与编辑</h2>
-  <ul>
-    <li>编辑，<em>The Innovation Life</em>，2024–至今</li>
-    <li>编委会成员，<em>American Journal of Biomedical and Life Sciences</em>，2024–至今</li>
-    <li>审稿人，<em>Imaging Neuroscience</em>，2026–至今</li>
-    <li>审稿人，<em>Experimental Brain Research</em>，2026–至今</li>
-    <li>审稿人，<em>Frontiers in Computational Neuroscience</em>，2024–至今</li>
-    <li>审稿人，<em>Journal of Neurophysiology</em>，2020–至今</li>
-    <li>会员，Society for Neuroscience，2021–至今</li>
-  </ul>
-</div>
+      <h3>会议</h3>
+      <ul>
+        <li>Machado, A., <strong>Zhu, J.</strong>, Garin, C.M., McPhail, M., Anderson, A., Calabro, F., Luna, B., et al. <em>White matter microstructure and working memory of macaques in adolescence.</em> Journal of Vision, 24(10), 981, 2024.</li>
+        <li><strong>Zhu, J.</strong>, Lodish, A.W., Silenzi, L., Kattner, E.A., Myatt, G.D., Gu, D., Robertson, M., et al. <em>Working memory and prefrontal neural activity of macaques in early adolescence.</em> Journal of Vision, 21(9), 2913, 2021.</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>教学</h2>
-  <ul>
-    <li>助教，NSC 5892 Systems/Integrative Neuroscience — Vanderbilt University，2023</li>
-  </ul>
-</div>
+    <section class="section">
+      <h2>演讲与海报</h2>
+      <ul>
+        <li>Maturational trajectories of cognitive and prefrontal activity in adolescence &mdash; Johns Hopkins University，2024年1月</li>
+        <li>Working memory development in adolescent macaques &mdash; Working Memory Symposium 2023，2023年5月</li>
+        <li>Neuronal activity changes in the macaque prefrontal cortex during adolescence &mdash; Society for Neuroscience，2022年11月</li>
+        <li>Structural brain changes of the macaque brain during adolescence &mdash; Society for Neuroscience，2022年11月</li>
+        <li>Precision of visuospatial working memory reports in adolescent monkeys &mdash; Society for Neuroscience，2022年11月</li>
+        <li>NMDA dependence of serial biases in working memory &mdash; CRCNS PI Meeting，2022年10月</li>
+        <li>Prefrontal neural changes in early adolescence related to working memory &mdash; Society for Neuroscience，2021年11月</li>
+        <li>Working memory and prefrontal neural activity of macaques in early adolescence &mdash; Vision Sciences Society，2021年5月</li>
+      </ul>
+    </section>
 
-<div class="section">
-  <h2>大学与社会服务</h2>
-  <ul>
-    <li>研究生顾问，Vanderbilt University 国际学生会，2023–2024</li>
-    <li>委员，Vanderbilt University 研究生荣誉委员会，2023–2024</li>
-    <li>学代会常委，南方科技大学，2016–2018</li>
-    <li>学生会主席，南方科技大学，2015</li>
-  </ul>
-</div>
-
-<div class="section">
-  <h2>演讲与海报</h2>
-  <ul>
-    <li>Maturational trajectories of cognitive and prefrontal activity in adolescence — Johns Hopkins University，2024年1月</li>
-    <li>Working memory development in adolescent macaques — Working Memory Symposium 2023，2023年5月</li>
-    <li>Neuronal activity changes in the macaque prefrontal cortex during adolescence — Society for Neuroscience，2022年11月</li>
-    <li>Structural brain changes of the macaque brain during adolescence — Society for Neuroscience，2022年11月</li>
-    <li>Precision of visuospatial working memory reports in adolescent monkeys — Society for Neuroscience，2022年11月</li>
-    <li>NMDA dependence of serial biases in working memory — CRCNS PI Meeting，2022年10月</li>
-    <li>Prefrontal neural changes in early adolescence related to working memory — Society for Neuroscience，2021年11月</li>
-    <li>Working memory and prefrontal neural activity of macaques in early adolescence — Vision Sciences Society，2021年5月</li>
-  </ul>
-</div>
-
-<div class="section">
-  <h2>其他培训与证书</h2>
-  <ul>
-    <li>数据科学基础课程 — Nashville Software School，2023年1月</li>
-    <li>数据科学基础证书 — Canvas Credentials / Badgr，2023年2月</li>
-    <li>数据科学案例课程证书 — Canvas Credentials / Badgr，2023年3月</li>
-    <li>数据科学沟通与协作证书 — Canvas Credentials / Badgr，2023年2月</li>
-    <li>Deep Learning Summer School — Neuromatch Academy，2021年8月</li>
-    <li>Computational Neuroscience Summer School — Neuromatch Academy，2020年8月</li>
-  </ul>
-</div>
-
+    <section class="section">
+      <h2>其他</h2>
+      <ul>
+        <li>研究生顾问 &mdash; Vanderbilt University 国际学生会，2023&ndash;2024</li>
+        <li>委员 &mdash; Vanderbilt University 研究生学术荣誉委员会，2023&ndash;2024</li>
+        <li>学代会常委 &mdash; 南方科技大学，2016&ndash;2018</li>
+        <li>学生会主席 &mdash; 南方科技大学，2015</li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>

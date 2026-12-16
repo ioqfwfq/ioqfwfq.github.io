@@ -9,6 +9,9 @@ main:
   - title: "Research"
     url: "/research/"
 
+  - title: "Publications"
+    url: "/publications/"
+
   - title: "Contact"
     url: "/contact/"
 
@@ -22,6 +25,9 @@ main-zh:
 
   - title: "研究"
     url: "/zh/research/"
+
+  - title: "论文"
+    url: "/zh/publications/"
 
   - title: "联系方式"
     url: "/zh/contact/"
